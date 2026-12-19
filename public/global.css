@@ -1,0 +1,139 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    color: #222;
+}
+
+/* Navigation */
+
+nav {
+    height: 65px;
+    background-color: #202123;
+    color: white;
+
+    display: flex;
+    align-items: center;
+
+    padding: 0 30px;
+}
+
+/* Chat container */
+
+.chats {
+    max-width: 850px;
+    height: calc(100vh - 145px);
+
+    margin: auto;
+    padding: 25px;
+
+    overflow-y: auto;
+}
+
+/* Welcome message */
+
+.welcome {
+    height: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #777;
+}
+
+/* Individual chat */
+
+.chat {
+    margin-bottom: 25px;
+}
+
+/* User message */
+
+.user {
+    background-color: #dceafe;
+
+    padding: 15px;
+    border-radius: 12px;
+
+    margin-bottom: 12px;
+    margin-left: auto;
+
+    max-width: 75%;
+    width: fit-content;
+}
+
+/* AI response */
+
+.ai {
+    background-color: white;
+
+    padding: 15px;
+    border-radius: 12px;
+
+    line-height: 1.6;
+    white-space: pre-wrap;
+}
+
+/* Prompt form */
+
+.prompt-box {
+    height: 80px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 10px;
+    padding: 10px 20px;
+
+    background-color: white;
+    border-top: 1px solid #ddd;
+}
+
+.prompt-box input {
+    width: 65%;
+    max-width: 650px;
+
+    padding: 14px;
+
+    border: 1px solid #ccc;
+    border-radius: 8px;
+
+    font-size: 16px;
+    outline: none;
+}
+
+.prompt-box input:focus {
+    border-color: #2563eb;
+}
+
+.prompt-box button {
+    padding: 14px 25px;
+
+    border: none;
+    border-radius: 8px;
+
+    background-color: #2563eb;
+    color: white;
+
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.prompt-box button:hover {
+    background-color: #1d4ed8;
+}
+.prompt-box select {
+    padding: 14px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: white;
+    font-size: 14px;
+    cursor: pointer;
+}
